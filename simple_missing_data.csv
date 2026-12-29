@@ -1,0 +1,13 @@
+Employee_ID,Name,Age,Department,Salary
+101,Aisha,24.0,IT,52000.0
+102,Bilal,31.0,Finance,61000.0
+103,Chen,,IT,58000.0
+104,David,45.0,,
+105,Emma,29.0,Marketing,64000.0
+106,Farhan,36.0,Finance,67000.0
+107,Grace,,IT,59000.0
+108,Hassan,28.0,Marketing,62000.0
+109,Iris,41.0,,
+110,Jamal,33.0,IT,71000.0
+111,Kiran,27.0,Finance,56000.0
+112,Lena,,Marketing,63000.0
